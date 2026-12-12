@@ -278,9 +278,9 @@ postgresql-ai-index-advisor/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Tiyashaghosh/postgresql-ai-index-advisor.git
+git clone https://github.com/kaavya0608/postgres-sql-prroject.git
 
-cd postgresql-ai-index-advisor
+cd postgres-sql-prroject
 ```
 
 ### 2. Create a Virtual Environment
